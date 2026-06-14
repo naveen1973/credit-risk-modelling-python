@@ -3,17 +3,17 @@
 Running summary of the DataCamp "Credit Risk Modelling in Python" course portfolio.
 Last updated: 2026-06-13.
 
-> **▶ Resume here (next session):** Chapter 1 is ~75–80% done. Next exercise = **missing-data handling**
-> (`loan_int_rate` 3,116 missing; `person_emp_length` 897 missing) — decide a treatment per column
-> (drop rows vs impute) and implement. Optional EDA to round out lesson 1.1: `pd.crosstab` + `.describe()`.
-> Then Chapter 1 wrap-up → compile the Word-doc write-up from the Real World Connections below.
+> **▶ Resume here (next session):** **Chapter 1 COMPLETE** — clean dataset (31,679 × 12, 0 nulls) saved to
+> `data/cr_loan_chapter1_clean.csv`; notebook fully annotated; public GitHub repo live at
+> https://github.com/naveen1973/credit-risk-modelling-python. **Next = Chapter 2: logistic regression for PD.**
+> Also: start the Chapter 2 private Word doc (mirror the Ch.1 structure).
 
 ---
 
 ## Chapter 1 — Exploring and Preparing Loan Data
 **Notebook:** `notebooks/01_data_exploration_and_prep.ipynb`
-**Data:** `data/cr_loan RAW DATA.csv` (raw, 32,581 rows × 12 cols)
-**Status:** 🟡 In progress
+**Data:** `data/cr_loan RAW DATA.csv` (raw, 32,581 rows × 12 cols) → `data/cr_loan_chapter1_clean.csv` (31,679 × 12)
+**Status:** ✅ Complete (notebook annotated; pushed to GitHub)
 
 | # | Exercise | Status | Notes |
 |---|----------|--------|-------|
