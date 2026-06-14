@@ -1,0 +1,35 @@
+# --- Virtual environment ---
+credit_risk_env/
+
+# --- Private working files (NOT part of the public portfolio) ---
+CLAUDE.md
+*.docx
+*.doc
+~$*
+
+# --- Course materials (copyright — not for redistribution) ---
+*.pdf
+*.mp4
+
+# --- Duplicate local downloads ---
+Files Downloaded/
+
+# --- Course-provided intermediate data (repo keeps only the raw input + my own cleaned output) ---
+data/cr_loan_outliers_and_missing_data_removed.csv
+data/cr_loan_ready.csv
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- VS Code workspace (local paths) ---
+*.code-workspace
+
+# --- OS ---
+.DS_Store
+Thumbs.db
